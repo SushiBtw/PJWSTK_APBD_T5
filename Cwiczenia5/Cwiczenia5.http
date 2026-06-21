@@ -1,0 +1,9 @@
+@baseUrl = http://localhost:5284
+
+### /pcs
+GET {{baseUrl}}/api/pcs
+Accept: application/json
+
+### /pcs/1/components
+GET {{baseUrl}}/api/pcs/1/components
+Accept: application/json
